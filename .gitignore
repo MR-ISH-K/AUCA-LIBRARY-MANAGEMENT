@@ -1,0 +1,18 @@
+# build output
+backend/target/
+frontend/node_modules/
+frontend/dist/
+# local secrets - never commit
+.env
+*.env
+.env.local
+# editors / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+backend/src/main/resources/application.properties
+docs/create-database.sql
+docs/*.docx
